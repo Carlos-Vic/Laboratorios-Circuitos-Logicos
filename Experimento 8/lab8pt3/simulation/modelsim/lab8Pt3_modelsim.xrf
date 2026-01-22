@@ -1,0 +1,15 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/carlo/OneDrive/Ambiente de Trabalho/Quartus/Experimento 8/lab8pt3/lab8Pt3.bdf
+source_file = 1, C:/Users/carlo/OneDrive/Ambiente de Trabalho/Quartus/Experimento 8/lab8pt3/lab8Pt3Teste.vwf
+source_file = 1, fdiv.vhd
+source_file = 1, C:/Users/carlo/OneDrive/Ambiente de Trabalho/Quartus/Experimento 8/lab8pt3/fdiv.v
+source_file = 1, C:/Users/carlo/OneDrive/Ambiente de Trabalho/Quartus/Experimento 8/lab8pt3/db/lab8Pt3.cbx.xml
+design_name = lab8Pt3
+instance = comp, \CLOCK_50~I , CLOCK_50, lab8Pt3, 1
+instance = comp, \CLOCK_50~clkctrl , CLOCK_50~clkctrl, lab8Pt3, 1
+instance = comp, \inst1~0 , inst1~0, lab8Pt3, 1
+instance = comp, \inst~0 , inst~0, lab8Pt3, 1
+instance = comp, \inst2~0 , inst2~0, lab8Pt3, 1
+instance = comp, \LEDR[2]~I , LEDR[2], lab8Pt3, 1
+instance = comp, \LEDR[1]~I , LEDR[1], lab8Pt3, 1
+instance = comp, \LEDR[0]~I , LEDR[0], lab8Pt3, 1

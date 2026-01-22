@@ -1,0 +1,837 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "09/03/2024 12:00:16"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    lab9
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module lab9_vlg_sample_tst(
+	CLOCK_50,
+	SW,
+	sampler_tx
+);
+input  CLOCK_50;
+input [2:0] SW;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(CLOCK_50 or SW)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module lab9_vlg_check_tst (
+	QC0,
+	QC1,
+	QC2,
+	QC3,
+	QD0,
+	QD1,
+	QD2,
+	QD3,
+	QDS0,
+	QDS1,
+	QDS2,
+	QM0,
+	QM1,
+	QM2,
+	QM3,
+	QMIN0,
+	QMIN1,
+	QMIN2,
+	QU0,
+	QU1,
+	QU2,
+	QU3,
+	sampler_rx
+);
+input  QC0;
+input  QC1;
+input  QC2;
+input  QC3;
+input  QD0;
+input  QD1;
+input  QD2;
+input  QD3;
+input  QDS0;
+input  QDS1;
+input  QDS2;
+input  QM0;
+input  QM1;
+input  QM2;
+input  QM3;
+input  QMIN0;
+input  QMIN1;
+input  QMIN2;
+input  QU0;
+input  QU1;
+input  QU2;
+input  QU3;
+input sampler_rx;
+
+reg  QC0_expected;
+reg  QC1_expected;
+reg  QC2_expected;
+reg  QC3_expected;
+reg  QD0_expected;
+reg  QD1_expected;
+reg  QD2_expected;
+reg  QD3_expected;
+reg  QDS0_expected;
+reg  QDS1_expected;
+reg  QDS2_expected;
+reg  QM0_expected;
+reg  QM1_expected;
+reg  QM2_expected;
+reg  QM3_expected;
+reg  QMIN0_expected;
+reg  QMIN1_expected;
+reg  QMIN2_expected;
+reg  QU0_expected;
+reg  QU1_expected;
+reg  QU2_expected;
+reg  QU3_expected;
+
+reg  QC0_prev;
+reg  QC1_prev;
+reg  QC2_prev;
+reg  QC3_prev;
+reg  QD0_prev;
+reg  QD1_prev;
+reg  QD2_prev;
+reg  QD3_prev;
+reg  QDS0_prev;
+reg  QDS1_prev;
+reg  QDS2_prev;
+reg  QM0_prev;
+reg  QM1_prev;
+reg  QM2_prev;
+reg  QM3_prev;
+reg  QMIN0_prev;
+reg  QMIN1_prev;
+reg  QMIN2_prev;
+reg  QU0_prev;
+reg  QU1_prev;
+reg  QU2_prev;
+reg  QU3_prev;
+
+reg  QC0_expected_prev;
+reg  QC1_expected_prev;
+reg  QC2_expected_prev;
+reg  QC3_expected_prev;
+reg  QD0_expected_prev;
+reg  QD1_expected_prev;
+reg  QD2_expected_prev;
+reg  QD3_expected_prev;
+reg  QDS0_expected_prev;
+reg  QDS1_expected_prev;
+reg  QDS2_expected_prev;
+reg  QM0_expected_prev;
+reg  QM1_expected_prev;
+reg  QM2_expected_prev;
+reg  QM3_expected_prev;
+reg  QMIN0_expected_prev;
+reg  QMIN1_expected_prev;
+reg  QMIN2_expected_prev;
+reg  QU0_expected_prev;
+reg  QU1_expected_prev;
+reg  QU2_expected_prev;
+reg  QU3_expected_prev;
+
+reg  last_QC0_exp;
+reg  last_QC1_exp;
+reg  last_QC2_exp;
+reg  last_QC3_exp;
+reg  last_QD0_exp;
+reg  last_QD1_exp;
+reg  last_QD2_exp;
+reg  last_QD3_exp;
+reg  last_QDS0_exp;
+reg  last_QDS1_exp;
+reg  last_QDS2_exp;
+reg  last_QM0_exp;
+reg  last_QM1_exp;
+reg  last_QM2_exp;
+reg  last_QM3_exp;
+reg  last_QMIN0_exp;
+reg  last_QMIN1_exp;
+reg  last_QMIN2_exp;
+reg  last_QU0_exp;
+reg  last_QU1_exp;
+reg  last_QU2_exp;
+reg  last_QU3_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:22] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 22'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	QC0_prev = QC0;
+	QC1_prev = QC1;
+	QC2_prev = QC2;
+	QC3_prev = QC3;
+	QD0_prev = QD0;
+	QD1_prev = QD1;
+	QD2_prev = QD2;
+	QD3_prev = QD3;
+	QDS0_prev = QDS0;
+	QDS1_prev = QDS1;
+	QDS2_prev = QDS2;
+	QM0_prev = QM0;
+	QM1_prev = QM1;
+	QM2_prev = QM2;
+	QM3_prev = QM3;
+	QMIN0_prev = QMIN0;
+	QMIN1_prev = QMIN1;
+	QMIN2_prev = QMIN2;
+	QU0_prev = QU0;
+	QU1_prev = QU1;
+	QU2_prev = QU2;
+	QU3_prev = QU3;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	QC0_expected_prev = QC0_expected;
+	QC1_expected_prev = QC1_expected;
+	QC2_expected_prev = QC2_expected;
+	QC3_expected_prev = QC3_expected;
+	QD0_expected_prev = QD0_expected;
+	QD1_expected_prev = QD1_expected;
+	QD2_expected_prev = QD2_expected;
+	QD3_expected_prev = QD3_expected;
+	QDS0_expected_prev = QDS0_expected;
+	QDS1_expected_prev = QDS1_expected;
+	QDS2_expected_prev = QDS2_expected;
+	QM0_expected_prev = QM0_expected;
+	QM1_expected_prev = QM1_expected;
+	QM2_expected_prev = QM2_expected;
+	QM3_expected_prev = QM3_expected;
+	QMIN0_expected_prev = QMIN0_expected;
+	QMIN1_expected_prev = QMIN1_expected;
+	QMIN2_expected_prev = QMIN2_expected;
+	QU0_expected_prev = QU0_expected;
+	QU1_expected_prev = QU1_expected;
+	QU2_expected_prev = QU2_expected;
+	QU3_expected_prev = QU3_expected;
+end
+
+
+
+// expected QM3
+initial
+begin
+	QM3_expected = 1'bX;
+end 
+
+// expected QM2
+initial
+begin
+	QM2_expected = 1'bX;
+end 
+
+// expected QM1
+initial
+begin
+	QM1_expected = 1'bX;
+end 
+
+// expected QM0
+initial
+begin
+	QM0_expected = 1'bX;
+end 
+
+// expected QC3
+initial
+begin
+	QC3_expected = 1'bX;
+end 
+
+// expected QC2
+initial
+begin
+	QC2_expected = 1'bX;
+end 
+
+// expected QC1
+initial
+begin
+	QC1_expected = 1'bX;
+end 
+
+// expected QC0
+initial
+begin
+	QC0_expected = 1'bX;
+end 
+
+// expected QD3
+initial
+begin
+	QD3_expected = 1'bX;
+end 
+
+// expected QD2
+initial
+begin
+	QD2_expected = 1'bX;
+end 
+
+// expected QD1
+initial
+begin
+	QD1_expected = 1'bX;
+end 
+
+// expected QD0
+initial
+begin
+	QD0_expected = 1'bX;
+end 
+
+// expected QU3
+initial
+begin
+	QU3_expected = 1'bX;
+end 
+
+// expected QU2
+initial
+begin
+	QU2_expected = 1'bX;
+end 
+
+// expected QU1
+initial
+begin
+	QU1_expected = 1'bX;
+end 
+
+// expected QU0
+initial
+begin
+	QU0_expected = 1'bX;
+end 
+
+// expected QDS2
+initial
+begin
+	QDS2_expected = 1'bX;
+end 
+
+// expected QDS1
+initial
+begin
+	QDS1_expected = 1'bX;
+end 
+
+// expected QDS0
+initial
+begin
+	QDS0_expected = 1'bX;
+end 
+
+// expected QMIN2
+initial
+begin
+	QMIN2_expected = 1'bX;
+end 
+
+// expected QMIN1
+initial
+begin
+	QMIN1_expected = 1'bX;
+end 
+
+// expected QMIN0
+initial
+begin
+	QMIN0_expected = 1'bX;
+end 
+// generate trigger
+always @(QC0_expected or QC0 or QC1_expected or QC1 or QC2_expected or QC2 or QC3_expected or QC3 or QD0_expected or QD0 or QD1_expected or QD1 or QD2_expected or QD2 or QD3_expected or QD3 or QDS0_expected or QDS0 or QDS1_expected or QDS1 or QDS2_expected or QDS2 or QM0_expected or QM0 or QM1_expected or QM1 or QM2_expected or QM2 or QM3_expected or QM3 or QMIN0_expected or QMIN0 or QMIN1_expected or QMIN1 or QMIN2_expected or QMIN2 or QU0_expected or QU0 or QU1_expected or QU1 or QU2_expected or QU2 or QU3_expected or QU3)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected QC0 = %b | expected QC1 = %b | expected QC2 = %b | expected QC3 = %b | expected QD0 = %b | expected QD1 = %b | expected QD2 = %b | expected QD3 = %b | expected QDS0 = %b | expected QDS1 = %b | expected QDS2 = %b | expected QM0 = %b | expected QM1 = %b | expected QM2 = %b | expected QM3 = %b | expected QMIN0 = %b | expected QMIN1 = %b | expected QMIN2 = %b | expected QU0 = %b | expected QU1 = %b | expected QU2 = %b | expected QU3 = %b | ",QC0_expected_prev,QC1_expected_prev,QC2_expected_prev,QC3_expected_prev,QD0_expected_prev,QD1_expected_prev,QD2_expected_prev,QD3_expected_prev,QDS0_expected_prev,QDS1_expected_prev,QDS2_expected_prev,QM0_expected_prev,QM1_expected_prev,QM2_expected_prev,QM3_expected_prev,QMIN0_expected_prev,QMIN1_expected_prev,QMIN2_expected_prev,QU0_expected_prev,QU1_expected_prev,QU2_expected_prev,QU3_expected_prev);
+	$display("| real QC0 = %b | real QC1 = %b | real QC2 = %b | real QC3 = %b | real QD0 = %b | real QD1 = %b | real QD2 = %b | real QD3 = %b | real QDS0 = %b | real QDS1 = %b | real QDS2 = %b | real QM0 = %b | real QM1 = %b | real QM2 = %b | real QM3 = %b | real QMIN0 = %b | real QMIN1 = %b | real QMIN2 = %b | real QU0 = %b | real QU1 = %b | real QU2 = %b | real QU3 = %b | ",QC0_prev,QC1_prev,QC2_prev,QC3_prev,QD0_prev,QD1_prev,QD2_prev,QD3_prev,QDS0_prev,QDS1_prev,QDS2_prev,QM0_prev,QM1_prev,QM2_prev,QM3_prev,QMIN0_prev,QMIN1_prev,QMIN2_prev,QU0_prev,QU1_prev,QU2_prev,QU3_prev);
+`endif
+	if (
+		( QC0_expected_prev !== 1'bx ) && ( QC0_prev !== QC0_expected_prev )
+		&& ((QC0_expected_prev !== last_QC0_exp) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QC0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QC0_expected_prev);
+		$display ("     Real value = %b", QC0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_QC0_exp = QC0_expected_prev;
+	end
+	if (
+		( QC1_expected_prev !== 1'bx ) && ( QC1_prev !== QC1_expected_prev )
+		&& ((QC1_expected_prev !== last_QC1_exp) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QC1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QC1_expected_prev);
+		$display ("     Real value = %b", QC1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_QC1_exp = QC1_expected_prev;
+	end
+	if (
+		( QC2_expected_prev !== 1'bx ) && ( QC2_prev !== QC2_expected_prev )
+		&& ((QC2_expected_prev !== last_QC2_exp) ||
+			on_first_change[3])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QC2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QC2_expected_prev);
+		$display ("     Real value = %b", QC2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[3] = 1'b0;
+		last_QC2_exp = QC2_expected_prev;
+	end
+	if (
+		( QC3_expected_prev !== 1'bx ) && ( QC3_prev !== QC3_expected_prev )
+		&& ((QC3_expected_prev !== last_QC3_exp) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QC3 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QC3_expected_prev);
+		$display ("     Real value = %b", QC3_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_QC3_exp = QC3_expected_prev;
+	end
+	if (
+		( QD0_expected_prev !== 1'bx ) && ( QD0_prev !== QD0_expected_prev )
+		&& ((QD0_expected_prev !== last_QD0_exp) ||
+			on_first_change[5])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QD0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QD0_expected_prev);
+		$display ("     Real value = %b", QD0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[5] = 1'b0;
+		last_QD0_exp = QD0_expected_prev;
+	end
+	if (
+		( QD1_expected_prev !== 1'bx ) && ( QD1_prev !== QD1_expected_prev )
+		&& ((QD1_expected_prev !== last_QD1_exp) ||
+			on_first_change[6])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QD1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QD1_expected_prev);
+		$display ("     Real value = %b", QD1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[6] = 1'b0;
+		last_QD1_exp = QD1_expected_prev;
+	end
+	if (
+		( QD2_expected_prev !== 1'bx ) && ( QD2_prev !== QD2_expected_prev )
+		&& ((QD2_expected_prev !== last_QD2_exp) ||
+			on_first_change[7])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QD2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QD2_expected_prev);
+		$display ("     Real value = %b", QD2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[7] = 1'b0;
+		last_QD2_exp = QD2_expected_prev;
+	end
+	if (
+		( QD3_expected_prev !== 1'bx ) && ( QD3_prev !== QD3_expected_prev )
+		&& ((QD3_expected_prev !== last_QD3_exp) ||
+			on_first_change[8])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QD3 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QD3_expected_prev);
+		$display ("     Real value = %b", QD3_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[8] = 1'b0;
+		last_QD3_exp = QD3_expected_prev;
+	end
+	if (
+		( QDS0_expected_prev !== 1'bx ) && ( QDS0_prev !== QDS0_expected_prev )
+		&& ((QDS0_expected_prev !== last_QDS0_exp) ||
+			on_first_change[9])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QDS0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QDS0_expected_prev);
+		$display ("     Real value = %b", QDS0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[9] = 1'b0;
+		last_QDS0_exp = QDS0_expected_prev;
+	end
+	if (
+		( QDS1_expected_prev !== 1'bx ) && ( QDS1_prev !== QDS1_expected_prev )
+		&& ((QDS1_expected_prev !== last_QDS1_exp) ||
+			on_first_change[10])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QDS1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QDS1_expected_prev);
+		$display ("     Real value = %b", QDS1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[10] = 1'b0;
+		last_QDS1_exp = QDS1_expected_prev;
+	end
+	if (
+		( QDS2_expected_prev !== 1'bx ) && ( QDS2_prev !== QDS2_expected_prev )
+		&& ((QDS2_expected_prev !== last_QDS2_exp) ||
+			on_first_change[11])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QDS2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QDS2_expected_prev);
+		$display ("     Real value = %b", QDS2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[11] = 1'b0;
+		last_QDS2_exp = QDS2_expected_prev;
+	end
+	if (
+		( QM0_expected_prev !== 1'bx ) && ( QM0_prev !== QM0_expected_prev )
+		&& ((QM0_expected_prev !== last_QM0_exp) ||
+			on_first_change[12])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QM0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QM0_expected_prev);
+		$display ("     Real value = %b", QM0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[12] = 1'b0;
+		last_QM0_exp = QM0_expected_prev;
+	end
+	if (
+		( QM1_expected_prev !== 1'bx ) && ( QM1_prev !== QM1_expected_prev )
+		&& ((QM1_expected_prev !== last_QM1_exp) ||
+			on_first_change[13])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QM1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QM1_expected_prev);
+		$display ("     Real value = %b", QM1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[13] = 1'b0;
+		last_QM1_exp = QM1_expected_prev;
+	end
+	if (
+		( QM2_expected_prev !== 1'bx ) && ( QM2_prev !== QM2_expected_prev )
+		&& ((QM2_expected_prev !== last_QM2_exp) ||
+			on_first_change[14])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QM2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QM2_expected_prev);
+		$display ("     Real value = %b", QM2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[14] = 1'b0;
+		last_QM2_exp = QM2_expected_prev;
+	end
+	if (
+		( QM3_expected_prev !== 1'bx ) && ( QM3_prev !== QM3_expected_prev )
+		&& ((QM3_expected_prev !== last_QM3_exp) ||
+			on_first_change[15])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QM3 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QM3_expected_prev);
+		$display ("     Real value = %b", QM3_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[15] = 1'b0;
+		last_QM3_exp = QM3_expected_prev;
+	end
+	if (
+		( QMIN0_expected_prev !== 1'bx ) && ( QMIN0_prev !== QMIN0_expected_prev )
+		&& ((QMIN0_expected_prev !== last_QMIN0_exp) ||
+			on_first_change[16])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QMIN0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QMIN0_expected_prev);
+		$display ("     Real value = %b", QMIN0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[16] = 1'b0;
+		last_QMIN0_exp = QMIN0_expected_prev;
+	end
+	if (
+		( QMIN1_expected_prev !== 1'bx ) && ( QMIN1_prev !== QMIN1_expected_prev )
+		&& ((QMIN1_expected_prev !== last_QMIN1_exp) ||
+			on_first_change[17])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QMIN1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QMIN1_expected_prev);
+		$display ("     Real value = %b", QMIN1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[17] = 1'b0;
+		last_QMIN1_exp = QMIN1_expected_prev;
+	end
+	if (
+		( QMIN2_expected_prev !== 1'bx ) && ( QMIN2_prev !== QMIN2_expected_prev )
+		&& ((QMIN2_expected_prev !== last_QMIN2_exp) ||
+			on_first_change[18])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QMIN2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QMIN2_expected_prev);
+		$display ("     Real value = %b", QMIN2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[18] = 1'b0;
+		last_QMIN2_exp = QMIN2_expected_prev;
+	end
+	if (
+		( QU0_expected_prev !== 1'bx ) && ( QU0_prev !== QU0_expected_prev )
+		&& ((QU0_expected_prev !== last_QU0_exp) ||
+			on_first_change[19])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QU0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QU0_expected_prev);
+		$display ("     Real value = %b", QU0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[19] = 1'b0;
+		last_QU0_exp = QU0_expected_prev;
+	end
+	if (
+		( QU1_expected_prev !== 1'bx ) && ( QU1_prev !== QU1_expected_prev )
+		&& ((QU1_expected_prev !== last_QU1_exp) ||
+			on_first_change[20])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QU1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QU1_expected_prev);
+		$display ("     Real value = %b", QU1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[20] = 1'b0;
+		last_QU1_exp = QU1_expected_prev;
+	end
+	if (
+		( QU2_expected_prev !== 1'bx ) && ( QU2_prev !== QU2_expected_prev )
+		&& ((QU2_expected_prev !== last_QU2_exp) ||
+			on_first_change[21])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QU2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QU2_expected_prev);
+		$display ("     Real value = %b", QU2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[21] = 1'b0;
+		last_QU2_exp = QU2_expected_prev;
+	end
+	if (
+		( QU3_expected_prev !== 1'bx ) && ( QU3_prev !== QU3_expected_prev )
+		&& ((QU3_expected_prev !== last_QU3_exp) ||
+			on_first_change[22])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port QU3 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", QU3_expected_prev);
+		$display ("     Real value = %b", QU3_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[22] = 1'b0;
+		last_QU3_exp = QU3_expected_prev;
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#100000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module lab9_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg CLOCK_50;
+reg [2:0] SW;
+// wires                                               
+wire QC0;
+wire QC1;
+wire QC2;
+wire QC3;
+wire QD0;
+wire QD1;
+wire QD2;
+wire QD3;
+wire QDS0;
+wire QDS1;
+wire QDS2;
+wire QM0;
+wire QM1;
+wire QM2;
+wire QM3;
+wire QMIN0;
+wire QMIN1;
+wire QMIN2;
+wire QU0;
+wire QU1;
+wire QU2;
+wire QU3;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+lab9 i1 (
+// port map - connection between master ports and signals/registers   
+	.CLOCK_50(CLOCK_50),
+	.QC0(QC0),
+	.QC1(QC1),
+	.QC2(QC2),
+	.QC3(QC3),
+	.QD0(QD0),
+	.QD1(QD1),
+	.QD2(QD2),
+	.QD3(QD3),
+	.QDS0(QDS0),
+	.QDS1(QDS1),
+	.QDS2(QDS2),
+	.QM0(QM0),
+	.QM1(QM1),
+	.QM2(QM2),
+	.QM3(QM3),
+	.QMIN0(QMIN0),
+	.QMIN1(QMIN1),
+	.QMIN2(QMIN2),
+	.QU0(QU0),
+	.QU1(QU1),
+	.QU2(QU2),
+	.QU3(QU3),
+	.SW(SW)
+);
+
+// CLOCK_50
+always
+begin
+	CLOCK_50 = 1'b0;
+	CLOCK_50 = #10000 1'b1;
+	#10000;
+end 
+// SW[ 2 ]
+initial
+begin
+	SW[2] = 1'b0;
+end 
+// SW[ 1 ]
+initial
+begin
+	SW[1] = 1'b1;
+	SW[1] = #20000 1'b0;
+end 
+// SW[ 0 ]
+initial
+begin
+	SW[0] = 1'b0;
+end 
+
+lab9_vlg_sample_tst tb_sample (
+	.CLOCK_50(CLOCK_50),
+	.SW(SW),
+	.sampler_tx(sampler)
+);
+
+lab9_vlg_check_tst tb_out(
+	.QC0(QC0),
+	.QC1(QC1),
+	.QC2(QC2),
+	.QC3(QC3),
+	.QD0(QD0),
+	.QD1(QD1),
+	.QD2(QD2),
+	.QD3(QD3),
+	.QDS0(QDS0),
+	.QDS1(QDS1),
+	.QDS2(QDS2),
+	.QM0(QM0),
+	.QM1(QM1),
+	.QM2(QM2),
+	.QM3(QM3),
+	.QMIN0(QMIN0),
+	.QMIN1(QMIN1),
+	.QMIN2(QMIN2),
+	.QU0(QU0),
+	.QU1(QU1),
+	.QU2(QU2),
+	.QU3(QU3),
+	.sampler_rx(sampler)
+);
+endmodule
+

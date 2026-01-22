@@ -1,0 +1,25 @@
+|Lab6
+A <= inst.DB_MAX_OUTPUT_PORT_TYPE
+E[0] => ~NO_FANOUT~
+E[1] => inst6.IN0
+E[2] => inst5.IN0
+E[2] => inst6.IN2
+E[3] => inst5.IN3
+E[4] => inst1.IN0
+E[4] => inst5.IN1
+E[5] => inst1.IN2
+E[5] => inst5.IN2
+E[5] => inst6.IN1
+E[6] => inst1.IN1
+E[6] => inst6.IN4
+E[7] => inst1.IN3
+E[8] => inst.IN1
+E[8] => inst1.IN4
+E[9] => inst.IN0
+E[9] => inst1.IN5
+E[9] => inst6.IN3
+B <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+C <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+D <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+

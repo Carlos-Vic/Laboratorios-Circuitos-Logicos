@@ -1,0 +1,12 @@
+|lab8Pt2
+LEDR[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+LEDR[1] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+LEDR[2] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+LEDR[3] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+KEY[2] => inst.CLK
+KEY[2] => inst3.CLK
+KEY[2] => inst2.CLK
+KEY[2] => inst1.CLK
+SW[1] => inst4.IN0
+
+

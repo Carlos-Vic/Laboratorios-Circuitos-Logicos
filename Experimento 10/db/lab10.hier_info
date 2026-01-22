@@ -1,0 +1,14 @@
+|lab10
+LuzVermelha <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst11.IN0
+CLK => inst1.CLK
+CLK => inst.CLK
+CLK => inst2.CLK
+A => inst2.DATAIN
+A => inst4.IN0
+LuzVerde <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+LuzVerdePedestre <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+LuzAmarela <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+LuzVermelhaPedestre <= inst19.DB_MAX_OUTPUT_PORT_TYPE
+
+

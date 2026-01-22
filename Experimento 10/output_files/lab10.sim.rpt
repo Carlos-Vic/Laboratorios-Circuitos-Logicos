@@ -1,0 +1,829 @@
+Simulator report for lab10
+Mon Sep 02 14:49:13 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 524 nodes    ;
+; Simulation Coverage         ;      72.47 % ;
+; Total Number of Transitions ; 29629        ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone II   ;
++-----------------------------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                                                                                            ;
++--------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------------+
+; Option                                                                                     ; Setting                                                                          ; Default Value ;
++--------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------------+
+; Simulation mode                                                                            ; Functional                                                                       ; Timing        ;
+; Start time                                                                                 ; 0 ns                                                                             ; 0 ns          ;
+; Simulation results format                                                                  ; VWF                                                                              ;               ;
+; Vector input source                                                                        ; C:/Users/carlo/OneDrive/Ambiente de Trabalho/Quartus/Experimento 10/Waveform.vwf ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On                                                                               ; On            ;
+; Check outputs                                                                              ; Off                                                                              ; Off           ;
+; Report simulation coverage                                                                 ; On                                                                               ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On                                                                               ; On            ;
+; Display missing 1-value coverage report                                                    ; On                                                                               ; On            ;
+; Display missing 0-value coverage report                                                    ; On                                                                               ; On            ;
+; Detect setup and hold time violations                                                      ; Off                                                                              ; Off           ;
+; Detect glitches                                                                            ; Off                                                                              ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off                                                                              ; Off           ;
+; Generate Signal Activity File                                                              ; Off                                                                              ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off                                                                              ; Off           ;
+; Group bus channels in simulation results                                                   ; Off                                                                              ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On                                                                               ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE                                                                       ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off                                                                              ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off                                                                              ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto                                                                             ; Auto          ;
++--------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II 64-Bit to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      72.47 % ;
+; Total nodes checked                                 ; 524          ;
+; Total output ports checked                          ; 523          ;
+; Total output ports with complete 1/0-value coverage ; 379          ;
+; Total output ports with no 1/0-value coverage       ; 144          ;
+; Total output ports with no 1-value coverage         ; 144          ;
+; Total output ports with no 0-value coverage         ; 144          ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                                                                                    ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+; Node Name                                                            ; Output Port Name                                                     ; Output Port Type ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+; |lab10|LV                                                            ; |lab10|LV                                                            ; pin_out          ;
+; |lab10|clk                                                           ; |lab10|clk                                                           ; out              ;
+; |lab10|Q2                                                            ; |lab10|Q2                                                            ; out              ;
+; |lab10|Q1                                                            ; |lab10|Q1                                                            ; out              ;
+; |lab10|Q0                                                            ; |lab10|Q0                                                            ; out              ;
+; |lab10|A                                                             ; |lab10|A                                                             ; out              ;
+; |lab10|LA                                                            ; |lab10|LA                                                            ; pin_out          ;
+; |lab10|LVE                                                           ; |lab10|LVE                                                           ; pin_out          ;
+; |lab10|LVP                                                           ; |lab10|LVP                                                           ; pin_out          ;
+; |lab10|LVEP                                                          ; |lab10|LVEP                                                          ; pin_out          ;
+; |lab10|D2                                                            ; |lab10|D2                                                            ; pin_out          ;
+; |lab10|D1                                                            ; |lab10|D1                                                            ; pin_out          ;
+; |lab10|D0                                                            ; |lab10|D0                                                            ; pin_out          ;
+; |lab10|rom:inst|contador[4]                                          ; |lab10|rom:inst|contador[4]                                          ; regout           ;
+; |lab10|rom:inst|contador~10                                          ; |lab10|rom:inst|contador~10                                          ; out              ;
+; |lab10|rom:inst|contador~11                                          ; |lab10|rom:inst|contador~11                                          ; out              ;
+; |lab10|rom:inst|contador~12                                          ; |lab10|rom:inst|contador~12                                          ; out              ;
+; |lab10|rom:inst|contador~13                                          ; |lab10|rom:inst|contador~13                                          ; out              ;
+; |lab10|rom:inst|contador~14                                          ; |lab10|rom:inst|contador~14                                          ; out              ;
+; |lab10|rom:inst|contador~15                                          ; |lab10|rom:inst|contador~15                                          ; out              ;
+; |lab10|rom:inst|contador[3]                                          ; |lab10|rom:inst|contador[3]                                          ; regout           ;
+; |lab10|rom:inst|contador[2]                                          ; |lab10|rom:inst|contador[2]                                          ; regout           ;
+; |lab10|rom:inst|contador[1]                                          ; |lab10|rom:inst|contador[1]                                          ; regout           ;
+; |lab10|rom:inst|contador[0]                                          ; |lab10|rom:inst|contador[0]                                          ; regout           ;
+; |lab10|rom:inst|saidas[1]                                            ; |lab10|rom:inst|saidas[1]                                            ; out0             ;
+; |lab10|rom:inst|Decoder0~0                                           ; |lab10|rom:inst|Decoder0~0                                           ; out0             ;
+; |lab10|rom:inst|Decoder0~1                                           ; |lab10|rom:inst|Decoder0~1                                           ; out0             ;
+; |lab10|rom:inst|Decoder0~2                                           ; |lab10|rom:inst|Decoder0~2                                           ; out0             ;
+; |lab10|rom:inst|Decoder1~0                                           ; |lab10|rom:inst|Decoder1~0                                           ; out0             ;
+; |lab10|rom:inst|Decoder2~0                                           ; |lab10|rom:inst|Decoder2~0                                           ; out0             ;
+; |lab10|rom:inst|Decoder2~1                                           ; |lab10|rom:inst|Decoder2~1                                           ; out0             ;
+; |lab10|rom:inst|Add0~0                                               ; |lab10|rom:inst|Add0~0                                               ; out0             ;
+; |lab10|rom:inst|Add0~1                                               ; |lab10|rom:inst|Add0~1                                               ; out0             ;
+; |lab10|rom:inst|Add0~2                                               ; |lab10|rom:inst|Add0~2                                               ; out0             ;
+; |lab10|rom:inst|Add0~3                                               ; |lab10|rom:inst|Add0~3                                               ; out0             ;
+; |lab10|rom:inst|Add0~4                                               ; |lab10|rom:inst|Add0~4                                               ; out0             ;
+; |lab10|rom:inst|Add0~5                                               ; |lab10|rom:inst|Add0~5                                               ; out0             ;
+; |lab10|rom:inst|Add0~6                                               ; |lab10|rom:inst|Add0~6                                               ; out0             ;
+; |lab10|rom:inst|Add0~7                                               ; |lab10|rom:inst|Add0~7                                               ; out0             ;
+; |lab10|rom:inst|Add0~8                                               ; |lab10|rom:inst|Add0~8                                               ; out0             ;
+; |lab10|rom:inst|Equal0~0                                             ; |lab10|rom:inst|Equal0~0                                             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~1              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~1              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~2              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~2              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~3              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~3              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~4              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~4              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~5              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~5              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~6              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~6              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~7              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~7              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~8              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~8              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~10             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~10             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~11             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~11             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~12             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~12             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~13             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~13             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~14             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~14             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~15             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~15             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~16             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~16             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~17             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~17             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~18             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~18             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~19             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~19             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~20             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~20             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~21             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~21             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~22             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~22             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~23             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~23             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~24             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~24             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~25             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~25             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~26             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~26             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~27             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~27             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~28             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~28             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~29             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~29             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~30             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~30             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~31             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~31             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~32             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~32             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~33             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~33             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~34             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~34             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~35             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~35             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~36             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~36             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~37             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~37             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~38             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~38             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~39             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~39             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~40             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~40             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~41             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~41             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~42             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~42             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~43             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~43             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~44             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~44             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~45             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~45             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~46             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~46             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~47             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~47             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~48             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~48             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~50             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~50             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~52             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~52             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~53             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~53             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~54             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~54             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~55             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~55             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~56             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~56             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~57             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~57             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~59             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~59             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~61             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~61             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~62             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~62             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~63             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~63             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~64             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~64             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~65             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~65             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~67             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~67             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~68             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~68             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~69             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~69             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~70             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~70             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~71             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~71             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|result_node[0]~0 ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|result_node[0]~0 ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~72             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~72             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~73             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~73             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~74             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~74             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~75             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~75             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~76             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~76             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~77             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~77             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~78             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~78             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~79             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~79             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~80             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~80             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~81             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~81             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~82             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~82             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~83             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~83             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~84             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~84             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~85             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~85             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~86             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~86             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~87             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~87             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~88             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~88             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~89             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~89             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~90             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~90             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~91             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~91             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~92             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~92             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~93             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~93             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~94             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~94             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~95             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~95             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~96             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~96             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~97             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~97             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~98             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~98             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~100            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~100            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~102            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~102            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~103            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~103            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~104            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~104            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~105            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~105            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~106            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~106            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~107            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~107            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~109            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~109            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~111            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~111            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~112            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~112            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~113            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~113            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~114            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~114            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~115            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~115            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~117            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~117            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~118            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~118            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~119            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~119            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~120            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~120            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~122            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~122            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~124            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~124            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~126            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~126            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~127            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~127            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~128            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~128            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~129            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~129            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~131            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~131            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~133            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~133            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~135            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~135            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~136            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~136            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~137            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~137            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~138            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~138            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~139            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~139            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~142            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~142            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~143            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~143            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|result_node[0]~1 ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|result_node[0]~1 ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|result_node[0]   ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|result_node[0]   ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~0              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~0              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~1              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~1              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~3              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~3              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~5              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~5              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~6              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~6              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~7              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~7              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~8              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~8              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~9              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~9              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~10             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~10             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~12             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~12             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~14             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~14             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~15             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~15             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~16             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~16             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~17             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~17             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~18             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~18             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~19             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~19             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~20             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~20             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~21             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~21             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~22             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~22             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~23             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~23             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~25             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~25             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~27             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~27             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~28             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~28             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~29             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~29             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~30             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~30             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~31             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~31             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~32             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~32             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~34             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~34             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~36             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~36             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~37             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~37             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~38             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~38             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~39             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~39             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~41             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~41             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~42             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~42             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~43             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~43             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~44             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~44             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~45             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~45             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~46             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~46             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~48             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~48             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~50             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~50             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~52             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~52             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~53             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~53             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~54             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~54             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~55             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~55             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~57             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~57             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~59             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~59             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~61             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~61             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~62             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~62             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~63             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~63             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~64             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~64             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~65             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~65             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~68             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~68             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~69             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~69             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~70             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~70             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~71             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~71             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|result_node[0]~0 ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|result_node[0]~0 ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~72             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~72             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~73             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~73             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~75             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~75             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~77             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~77             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~78             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~78             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~79             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~79             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~80             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~80             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~81             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~81             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~82             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~82             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~84             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~84             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~86             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~86             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~87             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~87             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~88             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~88             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~89             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~89             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~91             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~91             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~92             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~92             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~93             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~93             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~94             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~94             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~95             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~95             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~96             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~96             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~98             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~98             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~100            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~100            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~102            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~102            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~103            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~103            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~104            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~104            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~105            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~105            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~107            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~107            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~109            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~109            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~111            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~111            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~112            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~112            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~113            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~113            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~114            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~114            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~115            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~115            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~118            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~118            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~119            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~119            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~120            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~120            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~122            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~122            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~124            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~124            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~126            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~126            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~127            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~127            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~128            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~128            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~129            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~129            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~131            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~131            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~133            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~133            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~135            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~135            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~136            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~136            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~137            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~137            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~138            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~138            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~139            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~139            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~142            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~142            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~143            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~143            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|result_node[0]~1 ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|result_node[0]~1 ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|result_node[0]   ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|result_node[0]   ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~0              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~0              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~1              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~1              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~2              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~2              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~3              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~3              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~4              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~4              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~5              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~5              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~6              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~6              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~7              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~7              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~8              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~8              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~9              ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~9              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~10             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~10             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~11             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~11             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~12             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~12             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~13             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~13             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~14             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~14             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~15             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~15             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~16             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~16             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~17             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~17             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~18             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~18             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~19             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~19             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~20             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~20             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~21             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~21             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~23             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~23             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~25             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~25             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~27             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~27             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~28             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~28             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~29             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~29             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~30             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~30             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~32             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~32             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~34             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~34             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~36             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~36             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~37             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~37             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~38             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~38             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~39             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~39             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~40             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~40             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~43             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~43             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~45             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~45             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~48             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~48             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~50             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~50             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~52             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~52             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~53             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~53             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~54             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~54             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~55             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~55             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~57             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~57             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~59             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~59             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~61             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~61             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~62             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~62             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~63             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~63             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~64             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~64             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~65             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~65             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~68             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~68             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~69             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~69             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~70             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~70             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~71             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~71             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]~0 ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]~0 ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~73             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~73             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~75             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~75             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~77             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~77             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~78             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~78             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~79             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~79             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~80             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~80             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~82             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~82             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~84             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~84             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~86             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~86             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~87             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~87             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~88             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~88             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~89             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~89             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~90             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~90             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~93             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~93             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~95             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~95             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~98             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~98             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~100            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~100            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~102            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~102            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~103            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~103            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~104            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~104            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~105            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~105            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~107            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~107            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~109            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~109            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~111            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~111            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~112            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~112            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~113            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~113            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~114            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~114            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~115            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~115            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~118            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~118            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~119            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~119            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~120            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~120            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~122            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~122            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~124            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~124            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~126            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~126            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~127            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~127            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~128            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~128            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~129            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~129            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~131            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~131            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~133            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~133            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~135            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~135            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~136            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~136            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~137            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~137            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~138            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~138            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~139            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~139            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~142            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~142            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~143            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~143            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]   ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]   ; out0             ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                                       ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+; Node Name                                                            ; Output Port Name                                                     ; Output Port Type ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+; |lab10|rom:inst|contador[7]                                          ; |lab10|rom:inst|contador[7]                                          ; regout           ;
+; |lab10|rom:inst|contador[6]                                          ; |lab10|rom:inst|contador[6]                                          ; regout           ;
+; |lab10|rom:inst|contador[5]                                          ; |lab10|rom:inst|contador[5]                                          ; regout           ;
+; |lab10|rom:inst|contador~0                                           ; |lab10|rom:inst|contador~0                                           ; out              ;
+; |lab10|rom:inst|contador~1                                           ; |lab10|rom:inst|contador~1                                           ; out              ;
+; |lab10|rom:inst|contador~2                                           ; |lab10|rom:inst|contador~2                                           ; out              ;
+; |lab10|rom:inst|contador~3                                           ; |lab10|rom:inst|contador~3                                           ; out              ;
+; |lab10|rom:inst|contador~4                                           ; |lab10|rom:inst|contador~4                                           ; out              ;
+; |lab10|rom:inst|contador~5                                           ; |lab10|rom:inst|contador~5                                           ; out              ;
+; |lab10|rom:inst|contador~6                                           ; |lab10|rom:inst|contador~6                                           ; out              ;
+; |lab10|rom:inst|contador~7                                           ; |lab10|rom:inst|contador~7                                           ; out              ;
+; |lab10|rom:inst|contador~8                                           ; |lab10|rom:inst|contador~8                                           ; out              ;
+; |lab10|rom:inst|contador~9                                           ; |lab10|rom:inst|contador~9                                           ; out              ;
+; |lab10|rom:inst|contador[8]                                          ; |lab10|rom:inst|contador[8]                                          ; regout           ;
+; |lab10|rom:inst|contador[9]                                          ; |lab10|rom:inst|contador[9]                                          ; regout           ;
+; |lab10|rom:inst|contador[10]                                         ; |lab10|rom:inst|contador[10]                                         ; regout           ;
+; |lab10|rom:inst|contador[11]                                         ; |lab10|rom:inst|contador[11]                                         ; regout           ;
+; |lab10|rom:inst|contador[12]                                         ; |lab10|rom:inst|contador[12]                                         ; regout           ;
+; |lab10|rom:inst|contador[13]                                         ; |lab10|rom:inst|contador[13]                                         ; regout           ;
+; |lab10|rom:inst|contador[14]                                         ; |lab10|rom:inst|contador[14]                                         ; regout           ;
+; |lab10|rom:inst|contador[15]                                         ; |lab10|rom:inst|contador[15]                                         ; regout           ;
+; |lab10|rom:inst|Add0~9                                               ; |lab10|rom:inst|Add0~9                                               ; out0             ;
+; |lab10|rom:inst|Add0~10                                              ; |lab10|rom:inst|Add0~10                                              ; out0             ;
+; |lab10|rom:inst|Add0~11                                              ; |lab10|rom:inst|Add0~11                                              ; out0             ;
+; |lab10|rom:inst|Add0~12                                              ; |lab10|rom:inst|Add0~12                                              ; out0             ;
+; |lab10|rom:inst|Add0~13                                              ; |lab10|rom:inst|Add0~13                                              ; out0             ;
+; |lab10|rom:inst|Add0~14                                              ; |lab10|rom:inst|Add0~14                                              ; out0             ;
+; |lab10|rom:inst|Add0~15                                              ; |lab10|rom:inst|Add0~15                                              ; out0             ;
+; |lab10|rom:inst|Add0~16                                              ; |lab10|rom:inst|Add0~16                                              ; out0             ;
+; |lab10|rom:inst|Add0~17                                              ; |lab10|rom:inst|Add0~17                                              ; out0             ;
+; |lab10|rom:inst|Add0~18                                              ; |lab10|rom:inst|Add0~18                                              ; out0             ;
+; |lab10|rom:inst|Add0~19                                              ; |lab10|rom:inst|Add0~19                                              ; out0             ;
+; |lab10|rom:inst|Add0~20                                              ; |lab10|rom:inst|Add0~20                                              ; out0             ;
+; |lab10|rom:inst|Add0~21                                              ; |lab10|rom:inst|Add0~21                                              ; out0             ;
+; |lab10|rom:inst|Add0~22                                              ; |lab10|rom:inst|Add0~22                                              ; out0             ;
+; |lab10|rom:inst|Add0~23                                              ; |lab10|rom:inst|Add0~23                                              ; out0             ;
+; |lab10|rom:inst|Add0~24                                              ; |lab10|rom:inst|Add0~24                                              ; out0             ;
+; |lab10|rom:inst|Add0~25                                              ; |lab10|rom:inst|Add0~25                                              ; out0             ;
+; |lab10|rom:inst|Add0~26                                              ; |lab10|rom:inst|Add0~26                                              ; out0             ;
+; |lab10|rom:inst|Add0~27                                              ; |lab10|rom:inst|Add0~27                                              ; out0             ;
+; |lab10|rom:inst|Add0~28                                              ; |lab10|rom:inst|Add0~28                                              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~0              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~0              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~9              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~9              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~49             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~49             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~51             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~51             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~58             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~58             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~60             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~60             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~66             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~66             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~99             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~99             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~101            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~101            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~108            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~108            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~110            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~110            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~116            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~116            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~121            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~121            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~123            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~123            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~125            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~125            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~130            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~130            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~132            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~132            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~134            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~134            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~140            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~140            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~141            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~141            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~2              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~2              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~4              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~4              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~11             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~11             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~13             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~13             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~24             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~24             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~26             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~26             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~33             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~33             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~35             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~35             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~40             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~40             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~47             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~47             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~49             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~49             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~51             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~51             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~56             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~56             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~58             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~58             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~60             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~60             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~66             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~66             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~67             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~67             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~74             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~74             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~76             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~76             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~83             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~83             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~85             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~85             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~90             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~90             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~97             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~97             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~99             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~99             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~101            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~101            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~106            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~106            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~108            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~108            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~110            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~110            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~116            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~116            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~117            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~117            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~121            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~121            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~123            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~123            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~125            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~125            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~130            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~130            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~132            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~132            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~134            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~134            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~140            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~140            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~141            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~141            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~22             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~22             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~24             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~24             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~26             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~26             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~31             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~31             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~33             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~33             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~35             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~35             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~41             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~41             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~42             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~42             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~44             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~44             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~46             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~46             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~47             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~47             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~49             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~49             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~51             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~51             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~56             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~56             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~58             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~58             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~60             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~60             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~66             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~66             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~67             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~67             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~72             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~72             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~74             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~74             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~76             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~76             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~81             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~81             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~83             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~83             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~85             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~85             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~91             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~91             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~92             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~92             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~94             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~94             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~96             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~96             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~97             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~97             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~99             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~99             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~101            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~101            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~106            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~106            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~108            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~108            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~110            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~110            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~116            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~116            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~117            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~117            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~121            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~121            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~123            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~123            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~125            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~125            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~130            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~130            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~132            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~132            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~134            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~134            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~140            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~140            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~141            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~141            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]~1 ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]~1 ; out0             ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                                       ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+; Node Name                                                            ; Output Port Name                                                     ; Output Port Type ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+; |lab10|rom:inst|contador[7]                                          ; |lab10|rom:inst|contador[7]                                          ; regout           ;
+; |lab10|rom:inst|contador[6]                                          ; |lab10|rom:inst|contador[6]                                          ; regout           ;
+; |lab10|rom:inst|contador[5]                                          ; |lab10|rom:inst|contador[5]                                          ; regout           ;
+; |lab10|rom:inst|contador~0                                           ; |lab10|rom:inst|contador~0                                           ; out              ;
+; |lab10|rom:inst|contador~1                                           ; |lab10|rom:inst|contador~1                                           ; out              ;
+; |lab10|rom:inst|contador~2                                           ; |lab10|rom:inst|contador~2                                           ; out              ;
+; |lab10|rom:inst|contador~3                                           ; |lab10|rom:inst|contador~3                                           ; out              ;
+; |lab10|rom:inst|contador~4                                           ; |lab10|rom:inst|contador~4                                           ; out              ;
+; |lab10|rom:inst|contador~5                                           ; |lab10|rom:inst|contador~5                                           ; out              ;
+; |lab10|rom:inst|contador~6                                           ; |lab10|rom:inst|contador~6                                           ; out              ;
+; |lab10|rom:inst|contador~7                                           ; |lab10|rom:inst|contador~7                                           ; out              ;
+; |lab10|rom:inst|contador~8                                           ; |lab10|rom:inst|contador~8                                           ; out              ;
+; |lab10|rom:inst|contador~9                                           ; |lab10|rom:inst|contador~9                                           ; out              ;
+; |lab10|rom:inst|contador[8]                                          ; |lab10|rom:inst|contador[8]                                          ; regout           ;
+; |lab10|rom:inst|contador[9]                                          ; |lab10|rom:inst|contador[9]                                          ; regout           ;
+; |lab10|rom:inst|contador[10]                                         ; |lab10|rom:inst|contador[10]                                         ; regout           ;
+; |lab10|rom:inst|contador[11]                                         ; |lab10|rom:inst|contador[11]                                         ; regout           ;
+; |lab10|rom:inst|contador[12]                                         ; |lab10|rom:inst|contador[12]                                         ; regout           ;
+; |lab10|rom:inst|contador[13]                                         ; |lab10|rom:inst|contador[13]                                         ; regout           ;
+; |lab10|rom:inst|contador[14]                                         ; |lab10|rom:inst|contador[14]                                         ; regout           ;
+; |lab10|rom:inst|contador[15]                                         ; |lab10|rom:inst|contador[15]                                         ; regout           ;
+; |lab10|rom:inst|Add0~9                                               ; |lab10|rom:inst|Add0~9                                               ; out0             ;
+; |lab10|rom:inst|Add0~10                                              ; |lab10|rom:inst|Add0~10                                              ; out0             ;
+; |lab10|rom:inst|Add0~11                                              ; |lab10|rom:inst|Add0~11                                              ; out0             ;
+; |lab10|rom:inst|Add0~12                                              ; |lab10|rom:inst|Add0~12                                              ; out0             ;
+; |lab10|rom:inst|Add0~13                                              ; |lab10|rom:inst|Add0~13                                              ; out0             ;
+; |lab10|rom:inst|Add0~14                                              ; |lab10|rom:inst|Add0~14                                              ; out0             ;
+; |lab10|rom:inst|Add0~15                                              ; |lab10|rom:inst|Add0~15                                              ; out0             ;
+; |lab10|rom:inst|Add0~16                                              ; |lab10|rom:inst|Add0~16                                              ; out0             ;
+; |lab10|rom:inst|Add0~17                                              ; |lab10|rom:inst|Add0~17                                              ; out0             ;
+; |lab10|rom:inst|Add0~18                                              ; |lab10|rom:inst|Add0~18                                              ; out0             ;
+; |lab10|rom:inst|Add0~19                                              ; |lab10|rom:inst|Add0~19                                              ; out0             ;
+; |lab10|rom:inst|Add0~20                                              ; |lab10|rom:inst|Add0~20                                              ; out0             ;
+; |lab10|rom:inst|Add0~21                                              ; |lab10|rom:inst|Add0~21                                              ; out0             ;
+; |lab10|rom:inst|Add0~22                                              ; |lab10|rom:inst|Add0~22                                              ; out0             ;
+; |lab10|rom:inst|Add0~23                                              ; |lab10|rom:inst|Add0~23                                              ; out0             ;
+; |lab10|rom:inst|Add0~24                                              ; |lab10|rom:inst|Add0~24                                              ; out0             ;
+; |lab10|rom:inst|Add0~25                                              ; |lab10|rom:inst|Add0~25                                              ; out0             ;
+; |lab10|rom:inst|Add0~26                                              ; |lab10|rom:inst|Add0~26                                              ; out0             ;
+; |lab10|rom:inst|Add0~27                                              ; |lab10|rom:inst|Add0~27                                              ; out0             ;
+; |lab10|rom:inst|Add0~28                                              ; |lab10|rom:inst|Add0~28                                              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~0              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~0              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~9              ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~9              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~49             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~49             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~51             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~51             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~58             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~58             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~60             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~60             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~66             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~66             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~99             ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~99             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~101            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~101            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~108            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~108            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~110            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~110            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~116            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~116            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~121            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~121            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~123            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~123            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~125            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~125            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~130            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~130            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~132            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~132            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~134            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~134            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~140            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~140            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~141            ; |lab10|rom:inst|lpm_mux:Mux2|mux_joc:auto_generated|_~141            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~2              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~2              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~4              ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~4              ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~11             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~11             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~13             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~13             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~24             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~24             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~26             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~26             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~33             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~33             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~35             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~35             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~40             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~40             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~47             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~47             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~49             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~49             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~51             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~51             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~56             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~56             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~58             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~58             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~60             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~60             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~66             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~66             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~67             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~67             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~74             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~74             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~76             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~76             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~83             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~83             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~85             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~85             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~90             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~90             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~97             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~97             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~99             ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~99             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~101            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~101            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~106            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~106            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~108            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~108            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~110            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~110            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~116            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~116            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~117            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~117            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~121            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~121            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~123            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~123            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~125            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~125            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~130            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~130            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~132            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~132            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~134            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~134            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~140            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~140            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~141            ; |lab10|rom:inst|lpm_mux:Mux1|mux_joc:auto_generated|_~141            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~22             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~22             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~24             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~24             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~26             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~26             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~31             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~31             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~33             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~33             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~35             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~35             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~41             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~41             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~42             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~42             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~44             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~44             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~46             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~46             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~47             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~47             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~49             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~49             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~51             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~51             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~56             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~56             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~58             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~58             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~60             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~60             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~66             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~66             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~67             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~67             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~72             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~72             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~74             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~74             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~76             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~76             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~81             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~81             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~83             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~83             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~85             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~85             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~91             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~91             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~92             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~92             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~94             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~94             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~96             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~96             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~97             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~97             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~99             ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~99             ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~101            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~101            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~106            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~106            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~108            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~108            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~110            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~110            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~116            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~116            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~117            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~117            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~121            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~121            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~123            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~123            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~125            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~125            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~130            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~130            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~132            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~132            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~134            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~134            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~140            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~140            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~141            ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|_~141            ; out0             ;
+; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]~1 ; |lab10|rom:inst|lpm_mux:Mux0|mux_joc:auto_generated|result_node[0]~1 ; out0             ;
++----------------------------------------------------------------------+----------------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit Simulator
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Mon Sep 02 14:49:13 2024
+Info: Command: quartus_sim --simulation_results_format=VWF lab10 -c lab10
+Info (324025): Using vector source file "C:/Users/carlo/OneDrive/Ambiente de Trabalho/Quartus/Experimento 10/Waveform.vwf"
+Info (310003): Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info (310004): Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info (310002): Simulation partitioned into 1 sub-simulations
+Info (328053): Simulation coverage is      72.47 %
+Info (328052): Number of transitions in simulation is 29629
+Info (324045): Vector file lab10.sim.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II 64-Bit Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4445 megabytes
+    Info: Processing ended: Mon Sep 02 14:49:13 2024
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

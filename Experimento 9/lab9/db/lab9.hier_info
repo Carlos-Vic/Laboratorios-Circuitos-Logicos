@@ -1,0 +1,140 @@
+|lab9
+QC0 <= contadorMilesimos:inst.QC0
+CLOCK_50 => inst10.IN0
+SW[0] => ContadorSegundos:inst6.RESET
+SW[0] => ContadorMinutos:inst2.RESET
+SW[0] => inst12.IN1
+SW[0] => contadorMilesimos:inst.RESET
+SW[1] => inst5.IN0
+SW[2] => inst4.IN0
+SW[2] => inst12.IN2
+QC1 <= contadorMilesimos:inst.QC1
+QC2 <= contadorMilesimos:inst.QC2
+QC3 <= contadorMilesimos:inst.QC3
+QD0 <= contadorMilesimos:inst.QD0
+QD1 <= contadorMilesimos:inst.QD1
+QD2 <= contadorMilesimos:inst.QD2
+QD3 <= contadorMilesimos:inst.QD3
+QM0 <= contadorMilesimos:inst.QM0
+QM1 <= contadorMilesimos:inst.QM1
+QM2 <= contadorMilesimos:inst.QM2
+QM3 <= contadorMilesimos:inst.QM3
+QU0 <= ContadorSegundos:inst6.QU0
+QU1 <= ContadorSegundos:inst6.QU1
+QU2 <= ContadorSegundos:inst6.QU2
+QU3 <= ContadorSegundos:inst6.QU3
+QDS2 <= ContadorSegundos:inst6.QD2
+QDS0 <= ContadorSegundos:inst6.QD0
+QDS1 <= ContadorSegundos:inst6.QD1
+QMIN2 <= ContadorMinutos:inst2.Q2
+QMIN0 <= ContadorMinutos:inst2.Q0
+QMIN1 <= ContadorMinutos:inst2.Q1
+
+
+|lab9|contadorMilesimos:inst
+Carry <= contadorBCD09:inst26.Carry
+CLK => contadorBCD09:inst.CLK
+RESET => contadorBCD09:inst.RESET
+RESET => contadorBCD09:inst25.RESET
+RESET => contadorBCD09:inst26.RESET
+QM0 <= contadorBCD09:inst.Q0
+QM1 <= contadorBCD09:inst.Q1
+QM2 <= contadorBCD09:inst.Q2
+QM3 <= contadorBCD09:inst.Q3
+QC0 <= contadorBCD09:inst25.Q0
+QC1 <= contadorBCD09:inst25.Q1
+QC2 <= contadorBCD09:inst25.Q2
+QC3 <= contadorBCD09:inst25.Q3
+QD0 <= contadorBCD09:inst26.Q0
+QD1 <= contadorBCD09:inst26.Q1
+QD2 <= contadorBCD09:inst26.Q2
+QD3 <= contadorBCD09:inst26.Q3
+
+
+|lab9|contadorMilesimos:inst|contadorBCD09:inst26
+Q0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst10.IN1
+CLK => inst.CLK
+Q1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q3 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Carry <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab9|contadorMilesimos:inst|contadorBCD09:inst25
+Q0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst10.IN1
+CLK => inst.CLK
+Q1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q3 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Carry <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab9|contadorMilesimos:inst|contadorBCD09:inst
+Q0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst10.IN1
+CLK => inst.CLK
+Q1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q3 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Carry <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab9|ContadorMinutos:inst2
+Carry <= contadorBCD02:inst2.Carry
+CLK => contadorBCD02:inst2.CLK
+RESET => contadorBCD02:inst2.RESET
+Q2 <= contadorBCD02:inst2.Q2
+Q0 <= contadorBCD02:inst2.Q0
+Q1 <= contadorBCD02:inst2.Q1
+
+
+|lab9|ContadorMinutos:inst2|contadorBCD02:inst2
+Q0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst8.IN0
+CLK => inst.CLK
+Q1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Carry <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab9|ContadorSegundos:inst6
+Carry <= contadorBCD05:inst.Carry
+CLK => contadorBCD09:inst31.CLK
+RESET => contadorBCD09:inst31.RESET
+RESET => contadorBCD05:inst.RESET
+QU0 <= contadorBCD09:inst31.Q0
+QU1 <= contadorBCD09:inst31.Q1
+QU2 <= contadorBCD09:inst31.Q2
+QU3 <= contadorBCD09:inst31.Q3
+QD0 <= contadorBCD05:inst.Q0
+QD1 <= contadorBCD05:inst.Q1
+QD2 <= contadorBCD05:inst.Q2
+
+
+|lab9|ContadorSegundos:inst6|contadorBCD05:inst
+Q0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst10.IN1
+CLK => inst.CLK
+Q1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Carry <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab9|ContadorSegundos:inst6|contadorBCD09:inst31
+Q0 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+RESET => inst10.IN1
+CLK => inst.CLK
+Q1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q3 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Carry <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab9|latchsr:inst1
+Q <= inst.DB_MAX_OUTPUT_PORT_TYPE
+R => inst3.IN0
+S => inst2.IN0
+
+

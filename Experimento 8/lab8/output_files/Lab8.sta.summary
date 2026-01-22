@@ -1,0 +1,101 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow Model Setup 'inst7'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'inst'
+Slack : 1.016
+TNS   : 0.000
+
+Type  : Slow Model Setup 'inst6'
+Slack : 1.369
+TNS   : 0.000
+
+Type  : Slow Model Setup 'SW[0]'
+Slack : 2.997
+TNS   : 0.000
+
+Type  : Slow Model Hold 'SW[0]'
+Slack : -2.727
+TNS   : -2.727
+
+Type  : Slow Model Hold 'inst6'
+Slack : -1.099
+TNS   : -1.099
+
+Type  : Slow Model Hold 'inst'
+Slack : -0.746
+TNS   : -0.746
+
+Type  : Slow Model Hold 'inst7'
+Slack : 0.391
+TNS   : 0.000
+
+Type  : Slow Model Minimum Pulse Width 'SW[0]'
+Slack : -1.380
+TNS   : -2.380
+
+Type  : Slow Model Minimum Pulse Width 'inst'
+Slack : -0.500
+TNS   : -1.000
+
+Type  : Slow Model Minimum Pulse Width 'inst6'
+Slack : -0.500
+TNS   : -1.000
+
+Type  : Slow Model Minimum Pulse Width 'inst7'
+Slack : -0.500
+TNS   : -1.000
+
+Type  : Fast Model Setup 'inst7'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'inst'
+Slack : 0.807
+TNS   : 0.000
+
+Type  : Fast Model Setup 'inst6'
+Slack : 0.961
+TNS   : 0.000
+
+Type  : Fast Model Setup 'SW[0]'
+Slack : 1.840
+TNS   : 0.000
+
+Type  : Fast Model Hold 'SW[0]'
+Slack : -1.460
+TNS   : -1.460
+
+Type  : Fast Model Hold 'inst6'
+Slack : -0.581
+TNS   : -0.581
+
+Type  : Fast Model Hold 'inst'
+Slack : -0.427
+TNS   : -0.427
+
+Type  : Fast Model Hold 'inst7'
+Slack : 0.215
+TNS   : 0.000
+
+Type  : Fast Model Minimum Pulse Width 'SW[0]'
+Slack : -1.380
+TNS   : -2.380
+
+Type  : Fast Model Minimum Pulse Width 'inst'
+Slack : -0.500
+TNS   : -1.000
+
+Type  : Fast Model Minimum Pulse Width 'inst6'
+Slack : -0.500
+TNS   : -1.000
+
+Type  : Fast Model Minimum Pulse Width 'inst7'
+Slack : -0.500
+TNS   : -1.000
+
+------------------------------------------------------------

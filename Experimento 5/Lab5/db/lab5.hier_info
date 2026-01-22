@@ -1,0 +1,57 @@
+|lab5
+Sum <= mux8:inst.Saida
+s0 => mux8:inst.Dado[0]
+s1 => mux8:inst.Dado[1]
+s2 => mux8:inst.Dado[2]
+s3 => mux8:inst.Dado[3]
+s4 => mux8:inst.Dado[4]
+s5 => mux8:inst.Dado[5]
+s6 => mux8:inst.Dado[6]
+s7 => mux8:inst.Dado[7]
+A => mux8:inst.Escolha[2]
+A => mux8:inst1.Escolha[2]
+B => mux8:inst.Escolha[1]
+B => mux8:inst1.Escolha[1]
+Cin => mux8:inst.Escolha[0]
+Cin => mux8:inst1.Escolha[0]
+Cout <= mux8:inst1.Saida
+c0 => mux8:inst1.Dado[0]
+c1 => mux8:inst1.Dado[1]
+c2 => mux8:inst1.Dado[2]
+c3 => mux8:inst1.Dado[3]
+c4 => mux8:inst1.Dado[4]
+c5 => mux8:inst1.Dado[5]
+c6 => mux8:inst1.Dado[6]
+c7 => mux8:inst1.Dado[7]
+
+
+|lab5|mux8:inst
+Dado[0] => Mux0.IN7
+Dado[1] => Mux0.IN6
+Dado[2] => Mux0.IN5
+Dado[3] => Mux0.IN4
+Dado[4] => Mux0.IN3
+Dado[5] => Mux0.IN2
+Dado[6] => Mux0.IN1
+Dado[7] => Mux0.IN0
+Escolha[0] => Mux0.IN10
+Escolha[1] => Mux0.IN9
+Escolha[2] => Mux0.IN8
+Saida <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab5|mux8:inst1
+Dado[0] => Mux0.IN7
+Dado[1] => Mux0.IN6
+Dado[2] => Mux0.IN5
+Dado[3] => Mux0.IN4
+Dado[4] => Mux0.IN3
+Dado[5] => Mux0.IN2
+Dado[6] => Mux0.IN1
+Dado[7] => Mux0.IN0
+Escolha[0] => Mux0.IN10
+Escolha[1] => Mux0.IN9
+Escolha[2] => Mux0.IN8
+Saida <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+

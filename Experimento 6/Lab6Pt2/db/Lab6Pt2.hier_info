@@ -1,0 +1,34 @@
+|Lab6Pt2
+Out[0] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Out[1] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Out[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Out[3] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Out[4] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Out[5] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Out[6] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Out[7] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Out[8] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Out[9] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+A => inst.IN0
+A => inst12.IN0
+A => inst13.IN0
+B => inst1.IN0
+B => inst8.IN1
+B => inst9.IN1
+B => inst10.IN1
+B => inst11.IN1
+B => inst12.IN1
+B => inst13.IN1
+C => inst2.IN0
+C => inst6.IN2
+C => inst7.IN2
+C => inst8.IN2
+C => inst9.IN2
+D => inst3.IN0
+D => inst5.IN3
+D => inst6.IN3
+D => inst9.IN3
+D => inst10.IN3
+D => inst13.IN3
+
+

@@ -1,0 +1,40 @@
+|lab4
+Z <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => ComparadorPalavraBits:inst.A
+A[1] => ComparadorPalavraBits:inst1.A
+A[2] => ComparadorPalavraBits:inst2.A
+B[0] => ComparadorPalavraBits:inst.B
+B[1] => ComparadorPalavraBits:inst1.B
+B[2] => ComparadorPalavraBits:inst2.B
+
+
+|lab4|ComparadorPalavraBits:inst2
+Z <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst2.IN1
+B => inst.IN0
+A => inst1.IN0
+A => inst1.IN1
+A => inst.IN1
+
+
+|lab4|ComparadorPalavraBits:inst1
+Z <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst2.IN1
+B => inst.IN0
+A => inst1.IN0
+A => inst1.IN1
+A => inst.IN1
+
+
+|lab4|ComparadorPalavraBits:inst
+Z <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+B => inst2.IN0
+B => inst2.IN1
+B => inst.IN0
+A => inst1.IN0
+A => inst1.IN1
+A => inst.IN1
+
+

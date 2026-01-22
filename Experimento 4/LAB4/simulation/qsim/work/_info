@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\LAB4\simulation\qsim
+vlab4
+Z1 IcCAS:0_Gzbn9LN?FNZ60k1
+Z2 Vj_m=9hckMj5L3T0]:kA:h2
+Z3 dC:\Users\carlo\OneDrive\Ambiente de Trabalho\Quartus\Experimento 4\LAB4\simulation\qsim
+Z4 w1721923400
+Z5 8lab4.vo
+Z6 Flab4.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|lab4.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 GJDL<JnCm5<PXe3QA>aMZ1
+!s85 0
+Z11 !s108 1721923400.746000
+Z12 !s107 lab4.vo|
+!s101 -O0
+vlab4_vlg_check_tst
+!i10b 1
+Z13 !s100 46^4S[7:Zh=0H>zbzoo_I1
+Z14 Io9k`XBVS4Vz?8PhJdWO2]0
+Z15 VNY[cQzJ05VMn_:?67[eF60
+R3
+Z16 w1721923399
+Z17 8lab4.vt
+Z18 Flab4.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z19 !s108 1721923400.794000
+Z20 !s107 lab4.vt|
+Z21 !s90 -work|work|lab4.vt|
+!s101 -O0
+R9
+vlab4_vlg_sample_tst
+!i10b 1
+Z22 !s100 2z5:kHo1Y4BZ_fm:_=7CA3
+Z23 Ib^cUe`Ua>le4FnH?gj]LH0
+Z24 VPmfA@za=RR<_5g^92Rjf40
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+vlab4_vlg_vec_tst
+!i10b 1
+Z25 !s100 k9<69zhR_ELOEL<g:hQ4P1
+Z26 I>8A4TXmBi2WbjLXUFL7X>0
+Z27 V62>2YgfYG8@f3B0NOWl8P1
+R3
+R16
+R17
+R18
+Z28 L0 154
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9

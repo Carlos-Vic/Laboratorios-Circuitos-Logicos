@@ -1,0 +1,34 @@
+|lab4pt2
+Y1 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => inst.IN0
+A[1] => Comparador2:inst3.A
+B[0] => inst1.IN0
+B[1] => Comparador2:inst3.B
+Y2 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Y3 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab4pt2|Comparador2:inst3
+Y1 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+A => inst2.IN0
+A => inst4.IN0
+A => inst1.IN0
+B => inst.IN0
+B => inst4.IN1
+B => inst3.IN1
+Y2 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Y3 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|lab4pt2|Comparador2:inst2
+Y1 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+A => inst2.IN0
+A => inst4.IN0
+A => inst1.IN0
+B => inst.IN0
+B => inst4.IN1
+B => inst3.IN1
+Y2 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Y3 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+
+

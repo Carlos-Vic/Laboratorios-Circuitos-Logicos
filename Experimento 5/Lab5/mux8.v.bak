@@ -1,0 +1,8 @@
+// mux8.v
+module mux8 (
+    input wire [7:0] Dado, // Entradas do mux8
+    input wire [2:0] Escolha, // Seletores do mux8
+    output wire Saida       // Saída do mux8
+);
+    assign Saida = Dado[Escola];
+endmodule

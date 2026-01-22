@@ -1,0 +1,765 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow Model Setup 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : 0.379
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : 0.956
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : 0.962
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : 0.963
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : 0.963
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : 0.964
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : 0.967
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : 1.106
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : 1.144
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : 1.144
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : 1.378
+TNS   : 0.000
+
+Type  : Slow Model Setup 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : 1.395
+TNS   : 0.000
+
+Type  : Slow Model Setup 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : 1.433
+TNS   : 0.000
+
+Type  : Slow Model Setup 'CLOCK_50'
+Slack : 3.641
+TNS   : 0.000
+
+Type  : Slow Model Hold 'CLOCK_50'
+Slack : -3.371
+TNS   : -3.371
+
+Type  : Slow Model Hold 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -2.669
+TNS   : -3.355
+
+Type  : Slow Model Hold 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -2.540
+TNS   : -3.376
+
+Type  : Slow Model Hold 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -2.490
+TNS   : -2.490
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -2.251
+TNS   : -2.251
+
+Type  : Slow Model Hold 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : -2.220
+TNS   : -2.220
+
+Type  : Slow Model Hold 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : -2.215
+TNS   : -2.907
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -2.067
+TNS   : -2.764
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -2.055
+TNS   : -2.929
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -1.988
+TNS   : -2.682
+
+Type  : Slow Model Hold 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : -1.946
+TNS   : -3.071
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -1.926
+TNS   : -3.034
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -1.915
+TNS   : -1.915
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -1.901
+TNS   : -1.901
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -1.790
+TNS   : -2.953
+
+Type  : Slow Model Hold 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -1.692
+TNS   : -2.385
+
+Type  : Slow Model Hold 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : -1.547
+TNS   : -2.240
+
+Type  : Slow Model Hold 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : -1.546
+TNS   : -2.420
+
+Type  : Slow Model Hold 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : -1.456
+TNS   : -1.456
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -1.940
+TNS   : -2.228
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -1.702
+TNS   : -2.195
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -1.674
+TNS   : -1.819
+
+Type  : Slow Model Recovery 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : -1.571
+TNS   : -1.571
+
+Type  : Slow Model Recovery 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : -1.569
+TNS   : -1.569
+
+Type  : Slow Model Recovery 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : -1.507
+TNS   : -2.314
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -1.482
+TNS   : -2.329
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -1.472
+TNS   : -2.721
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -1.472
+TNS   : -1.746
+
+Type  : Slow Model Recovery 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : -1.367
+TNS   : -2.083
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -1.330
+TNS   : -1.517
+
+Type  : Slow Model Recovery 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : -1.325
+TNS   : -2.542
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -1.291
+TNS   : -1.425
+
+Type  : Slow Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -1.290
+TNS   : -1.910
+
+Type  : Slow Model Recovery 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : -1.136
+TNS   : -1.136
+
+Type  : Slow Model Recovery 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -0.661
+TNS   : -0.661
+
+Type  : Slow Model Recovery 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -0.482
+TNS   : -0.482
+
+Type  : Slow Model Recovery 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -0.111
+TNS   : -0.111
+
+Type  : Slow Model Recovery 'CLOCK_50'
+Slack : 0.847
+TNS   : 0.000
+
+Type  : Slow Model Removal 'CLOCK_50'
+Slack : -1.784
+TNS   : -1.784
+
+Type  : Slow Model Removal 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -1.082
+TNS   : -1.082
+
+Type  : Slow Model Removal 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -0.953
+TNS   : -0.953
+
+Type  : Slow Model Removal 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -0.903
+TNS   : -0.903
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -0.529
+TNS   : -0.529
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -0.480
+TNS   : -0.480
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -0.445
+TNS   : -0.445
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -0.413
+TNS   : -0.413
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -0.326
+TNS   : -0.326
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -0.304
+TNS   : -0.304
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -0.293
+TNS   : -0.293
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -0.068
+TNS   : -0.068
+
+Type  : Slow Model Removal 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : 0.030
+TNS   : 0.000
+
+Type  : Slow Model Removal 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : 0.251
+TNS   : 0.000
+
+Type  : Slow Model Removal 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : 0.252
+TNS   : 0.000
+
+Type  : Slow Model Removal 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : 0.342
+TNS   : 0.000
+
+Type  : Slow Model Removal 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : 0.671
+TNS   : 0.000
+
+Type  : Slow Model Removal 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : 1.104
+TNS   : 0.000
+
+Type  : Slow Model Removal 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : 1.106
+TNS   : 0.000
+
+Type  : Slow Model Minimum Pulse Width 'CLOCK_50'
+Slack : -1.222
+TNS   : -2.222
+
+Type  : Slow Model Minimum Pulse Width 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -1.127
+TNS   : -3.762
+
+Type  : Slow Model Minimum Pulse Width 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -1.127
+TNS   : -3.762
+
+Type  : Slow Model Minimum Pulse Width 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -1.127
+TNS   : -3.762
+
+Type  : Slow Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Slow Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Setup 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : 0.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : 0.774
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : 0.777
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : 0.778
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : 0.779
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : 0.779
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : 0.781
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : 0.851
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : 0.859
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : 0.860
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : 0.965
+TNS   : 0.000
+
+Type  : Fast Model Setup 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : 0.977
+TNS   : 0.000
+
+Type  : Fast Model Setup 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : 1.002
+TNS   : 0.000
+
+Type  : Fast Model Setup 'CLOCK_50'
+Slack : 2.140
+TNS   : 0.000
+
+Type  : Fast Model Hold 'CLOCK_50'
+Slack : -1.760
+TNS   : -1.760
+
+Type  : Fast Model Hold 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -1.293
+TNS   : -1.687
+
+Type  : Fast Model Hold 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -1.241
+TNS   : -1.712
+
+Type  : Fast Model Hold 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -1.213
+TNS   : -1.213
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -1.105
+TNS   : -1.105
+
+Type  : Fast Model Hold 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : -1.104
+TNS   : -1.104
+
+Type  : Fast Model Hold 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : -1.090
+TNS   : -1.487
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -1.003
+TNS   : -1.404
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -0.995
+TNS   : -1.475
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -0.988
+TNS   : -1.387
+
+Type  : Fast Model Hold 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : -0.963
+TNS   : -1.560
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -0.945
+TNS   : -1.530
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -0.935
+TNS   : -0.935
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -0.927
+TNS   : -0.927
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -0.901
+TNS   : -1.523
+
+Type  : Fast Model Hold 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -0.834
+TNS   : -1.233
+
+Type  : Fast Model Hold 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : -0.784
+TNS   : -1.182
+
+Type  : Fast Model Hold 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : -0.768
+TNS   : -1.247
+
+Type  : Fast Model Hold 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : -0.738
+TNS   : -0.738
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -0.455
+TNS   : -0.455
+
+Type  : Fast Model Recovery 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : -0.398
+TNS   : -0.585
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -0.393
+TNS   : -0.624
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -0.325
+TNS   : -0.421
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -0.320
+TNS   : -0.320
+
+Type  : Fast Model Recovery 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : -0.269
+TNS   : -0.269
+
+Type  : Fast Model Recovery 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : -0.269
+TNS   : -0.269
+
+Type  : Fast Model Recovery 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : -0.268
+TNS   : -0.268
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -0.246
+TNS   : -0.246
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -0.241
+TNS   : -0.241
+
+Type  : Fast Model Recovery 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : -0.201
+TNS   : -0.201
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -0.176
+TNS   : -0.176
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -0.163
+TNS   : -0.288
+
+Type  : Fast Model Recovery 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -0.147
+TNS   : -0.147
+
+Type  : Fast Model Recovery 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -0.141
+TNS   : -0.141
+
+Type  : Fast Model Recovery 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : -0.068
+TNS   : -0.068
+
+Type  : Fast Model Recovery 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -0.067
+TNS   : -0.067
+
+Type  : Fast Model Recovery 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : 0.381
+TNS   : 0.000
+
+Type  : Fast Model Recovery 'CLOCK_50'
+Slack : 0.685
+TNS   : 0.000
+
+Type  : Fast Model Removal 'CLOCK_50'
+Slack : -0.991
+TNS   : -0.991
+
+Type  : Fast Model Removal 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -0.524
+TNS   : -0.524
+
+Type  : Fast Model Removal 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -0.472
+TNS   : -0.472
+
+Type  : Fast Model Removal 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -0.444
+TNS   : -0.444
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -0.283
+TNS   : -0.283
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -0.246
+TNS   : -0.246
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -0.239
+TNS   : -0.239
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -0.211
+TNS   : -0.211
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -0.186
+TNS   : -0.186
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -0.153
+TNS   : -0.153
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -0.135
+TNS   : -0.135
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -0.079
+TNS   : -0.079
+
+Type  : Fast Model Removal 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -0.012
+TNS   : -0.012
+
+Type  : Fast Model Removal 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : 0.086
+TNS   : 0.000
+
+Type  : Fast Model Removal 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : 0.102
+TNS   : 0.000
+
+Type  : Fast Model Removal 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : 0.132
+TNS   : 0.000
+
+Type  : Fast Model Removal 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : 0.272
+TNS   : 0.000
+
+Type  : Fast Model Removal 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : 0.472
+TNS   : 0.000
+
+Type  : Fast Model Removal 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : 0.473
+TNS   : 0.000
+
+Type  : Fast Model Minimum Pulse Width 'CLOCK_50'
+Slack : -1.222
+TNS   : -2.222
+
+Type  : Fast Model Minimum Pulse Width 'ContadorMinutos:inst2|contadorBCD02:inst2|inst'
+Slack : -0.785
+TNS   : -2.570
+
+Type  : Fast Model Minimum Pulse Width 'ContadorMinutos:inst2|contadorBCD02:inst2|inst2'
+Slack : -0.785
+TNS   : -2.570
+
+Type  : Fast Model Minimum Pulse Width 'ContadorMinutos:inst2|contadorBCD02:inst2|inst3'
+Slack : -0.785
+TNS   : -2.570
+
+Type  : Fast Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD05:inst|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD05:inst|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD05:inst|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD09:inst31|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD09:inst31|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'ContadorSegundos:inst6|contadorBCD09:inst31|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst25|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst25|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst25|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst26|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst26|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst26|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst|inst'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst|inst2'
+Slack : -0.500
+TNS   : -2.000
+
+Type  : Fast Model Minimum Pulse Width 'contadorMilesimos:inst|contadorBCD09:inst|inst3'
+Slack : -0.500
+TNS   : -2.000
+
+------------------------------------------------------------

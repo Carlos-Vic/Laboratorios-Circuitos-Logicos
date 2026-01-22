@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\carlo\OneDrive\Ambiente de Trabalho\Quartus\Experimento 8\testeFFJK\simulation\qsim
+vtesteFFJK
+Z1 !s100 538>`DbH[RiUWADY8=S^E0
+Z2 IEM2VIM52?^j7J0BiFN@j`0
+Z3 VB8Ske?1>R`1GU<_Kj2W^=3
+Z4 dC:\Users\carlo\OneDrive\Ambiente de Trabalho\Quartus\Experimento 8\testeFFJK (primeira questão)\simulation\qsim
+Z5 w1724687716
+Z6 8testeFFJK.vo
+Z7 FtesteFFJK.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|testeFFJK.vo|
+Z10 o-work work -O0
+Z11 nteste@f@f@j@k
+!i10b 1
+!s85 0
+Z12 !s108 1724687716.759000
+Z13 !s107 testeFFJK.vo|
+!s101 -O0
+vtesteFFJK_vlg_check_tst
+!i10b 1
+!s100 J5n]hC1Be:6gT;4QJRGKC0
+I0SFNlLQnMm5dBdIm88za<1
+Z14 V8liRV]1C`aNZecJ111djb2
+R4
+Z15 w1724687715
+Z16 8testeFFJK.vt
+Z17 FtesteFFJK.vt
+L0 57
+R8
+r1
+!s85 0
+31
+Z18 !s108 1724687716.811000
+Z19 !s107 testeFFJK.vt|
+Z20 !s90 -work|work|testeFFJK.vt|
+!s101 -O0
+R10
+Z21 nteste@f@f@j@k_vlg_check_tst
+vtesteFFJK_vlg_sample_tst
+!i10b 1
+Z22 !s100 gLTAi4SZ<co4?nW0=[K1@0
+Z23 I4I5AhU:ONAK;zBgKT4Dn;0
+Z24 VLGQ_k[Mj`Hin9e?`ccmUW2
+R4
+R15
+R16
+R17
+L0 29
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10
+Z25 nteste@f@f@j@k_vlg_sample_tst
+vtesteFFJK_vlg_vec_tst
+!i10b 1
+Z26 !s100 e;TB^JH1g[c;gmMc=6gR40
+Z27 I<h3b@P[=2EiHQ;61gmKAX2
+Z28 V?dm>Wi@;HH=kg51KW^?2H3
+R4
+R15
+R16
+R17
+Z29 L0 233
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10
+Z30 nteste@f@f@j@k_vlg_vec_tst

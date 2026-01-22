@@ -1,0 +1,86 @@
+|Lab6Pt3
+LEDG[0] <= coder:inst.D
+LEDG[1] <= coder:inst.C
+LEDG[2] <= coder:inst.B
+LEDG[3] <= coder:inst.A
+SW[0] => coder:inst.E[0]
+SW[1] => coder:inst.E[1]
+SW[2] => coder:inst.E[2]
+SW[3] => coder:inst.E[3]
+SW[4] => coder:inst.E[4]
+SW[5] => coder:inst.E[5]
+SW[6] => coder:inst.E[6]
+SW[7] => coder:inst.E[7]
+SW[8] => coder:inst.E[8]
+SW[9] => coder:inst.E[9]
+LEDR[0] <= decoder:inst1.Out[0]
+LEDR[1] <= decoder:inst1.Out[1]
+LEDR[2] <= decoder:inst1.Out[2]
+LEDR[3] <= decoder:inst1.Out[3]
+LEDR[4] <= decoder:inst1.Out[4]
+LEDR[5] <= decoder:inst1.Out[5]
+LEDR[6] <= decoder:inst1.Out[6]
+LEDR[7] <= decoder:inst1.Out[7]
+LEDR[8] <= decoder:inst1.Out[8]
+LEDR[9] <= decoder:inst1.Out[9]
+
+
+|Lab6Pt3|coder:inst
+A <= inst.DB_MAX_OUTPUT_PORT_TYPE
+E[0] => ~NO_FANOUT~
+E[1] => inst6.IN0
+E[2] => inst5.IN0
+E[2] => inst6.IN2
+E[3] => inst5.IN3
+E[4] => inst1.IN0
+E[4] => inst5.IN1
+E[5] => inst1.IN2
+E[5] => inst5.IN2
+E[5] => inst6.IN1
+E[6] => inst1.IN1
+E[6] => inst6.IN4
+E[7] => inst1.IN3
+E[8] => inst.IN1
+E[8] => inst1.IN4
+E[9] => inst.IN0
+E[9] => inst1.IN5
+E[9] => inst6.IN3
+B <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+C <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+D <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Lab6Pt3|decoder:inst1
+Out[0] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Out[1] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Out[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Out[3] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Out[4] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Out[5] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Out[6] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Out[7] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Out[8] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Out[9] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+A => inst.IN0
+A => inst12.IN0
+A => inst13.IN0
+B => inst1.IN0
+B => inst8.IN1
+B => inst9.IN1
+B => inst10.IN1
+B => inst11.IN1
+B => inst12.IN1
+B => inst13.IN1
+C => inst2.IN0
+C => inst6.IN2
+C => inst7.IN2
+C => inst8.IN2
+C => inst9.IN2
+D => inst3.IN0
+D => inst5.IN3
+D => inst6.IN3
+D => inst9.IN3
+D => inst10.IN3
+D => inst13.IN3
+
+

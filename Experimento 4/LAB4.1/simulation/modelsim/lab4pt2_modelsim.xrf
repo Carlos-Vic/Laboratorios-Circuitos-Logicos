@@ -1,0 +1,14 @@
+vendor_name = ModelSim
+source_file = 1, Comparador2.1
+source_file = 1, E:/LAB4.1/lab4pt2.bdf
+source_file = 1, E:/LAB4.1/Comparador2.bdf
+source_file = 1, E:/LAB4.1/lab4pt2.vwf
+source_file = 1, E:/LAB4.1/db/lab4pt2.cbx.xml
+design_name = lab4pt2
+instance = comp, \B[1]~I , B[1], lab4pt2, 1
+instance = comp, \A[1]~I , A[1], lab4pt2, 1
+instance = comp, \B[0]~I , B[0], lab4pt2, 1
+instance = comp, \A[0]~I , A[0], lab4pt2, 1
+instance = comp, \Y1~I , Y1, lab4pt2, 1
+instance = comp, \Y2~I , Y2, lab4pt2, 1
+instance = comp, \Y3~I , Y3, lab4pt2, 1

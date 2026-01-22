@@ -1,0 +1,21 @@
+module rom(
+	input [3:0] endereco,
+	output[7:0] dados
+);	
+
+always_comb
+	casex (endereco)
+	 4'b 0000: dados = 8'b 00110001;
+	 4'b 0001: dados = 8'b 00110101;
+	 4'b 0010: dados = 8'b 01010010;
+	 4'b 0011: dados = 8'b 01010100;
+	 4'b 0100: dados = 8'b 10001011;
+	 4'b 0101: dados = 8'b 10001100;
+	 4'b 0110: dados = 8'b 100x0000;
+	 4'b 0111: dados = 8'b 100x0100;
+	 4'b 1000: dados = 8'b 0x000000;
+	 4'b 1001: dados = 8'b 0x000100;
+	 default: dados = 8'b 00000000;
+	endcase
+
+endmodule
